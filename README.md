@@ -1,7 +1,7 @@
 # Chat Unleashed
 
 [![CI](https://github.com/PotterSkxawng/chat-unleashed/actions/workflows/ci.yml/badge.svg)](https://github.com/PotterSkxawng/chat-unleashed/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/github/license/PotterSkxawng/chat-unleashed)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE)
 [![Release: Public Beta 2](https://img.shields.io/badge/release-Public%20Beta%202-0A84FF)](https://github.com/PotterSkxawng/chat-unleashed/releases/tag/preview-public-beta2)
 ![Apple Silicon](https://img.shields.io/badge/macOS-Apple%20Silicon-black?logo=apple)
 ![MCP tools](https://img.shields.io/badge/MCP%20tools-90-0A84FF)
@@ -217,4 +217,8 @@ The repository intentionally does not publish `chat-unleashed` to npm yet. Insta
 
 ## License
 
-Chat Unleashed is available under the [MIT License](LICENSE).
+Chat Unleashed is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT terms for everyone except Anthropic, PBC and its affiliates, which receive no rights of any kind, including training, evaluation, and distillation rights.
+
+MITNC-1.0 is source-available, not OSI open source, because the Open Source Definition forbids restrictions aimed at a specific organization. If you need an OSI-approved license for packaging or corporate policy reasons, use the last MIT release (commit `d166c9c` and earlier, tagged `preview-public-beta2`) instead.
+
+This change is forward-only: every release previously published under the MIT License remains MIT for anyone who already has it, and those grants cannot be revoked.
