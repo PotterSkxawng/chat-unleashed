@@ -46,6 +46,20 @@ A build only updates `dist/`; it does not deploy or restart a running server.
 - Add or adjust smoke tests when behavior changes, and update the relevant documentation when commands or interfaces change.
 - Do not claim broad UI compatibility without testing on an appropriate Mac. CI cannot grant every macOS Automation or Accessibility permission.
 
+## Licensing of contributions
+
+Chat Unleashed ships under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). By opening a pull request, patch, or any other change, you agree that:
+
+- you wrote the contribution, or you have the right to submit it under terms no stricter than MITNC-1.0;
+- you license it to this project under MITNC-1.0; and
+- the maintainer may relicense it, now or later, including under a different license, without asking you again.
+
+The third point is the one that matters years from now. Copyright in your contribution stays yours, but a single outside contribution without that grant freezes this repository's license permanently, because changing it afterwards would require tracking down every contributor for permission. That is why the grant is a condition of contributing rather than a request.
+
+Do not submit code you cannot license this way. AI-generated code counts: if you have not checked that its output terms permit this contribution, do not open the pull request.
+
+There is no separate agreement to sign and no CLA bot. Submitting the pull request is the grant.
+
 ## Pull requests
 
 1. Branch from the current `main`.
@@ -54,6 +68,6 @@ A build only updates `dist/`; it does not deploy or restart a running server.
 4. Keep screenshots and logs minimal and sanitized.
 5. Prefer conventional commit subjects such as `fix(cli): handle missing profile` or `docs: clarify setup`.
 
-Maintainers may request revisions, more evidence, or a smaller scope. A reviewed contribution is not guaranteed to merge. By submitting a contribution, you confirm that you can offer it under the repository's [MIT License](LICENSE). There is no contributor license agreement.
+Maintainers may request revisions, more evidence, or a smaller scope. A reviewed contribution is not guaranteed to merge.
 
 Follow the [Code of Conduct](CODE_OF_CONDUCT.md) when participating. For routine help, see [SUPPORT.md](SUPPORT.md).
